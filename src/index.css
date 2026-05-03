@@ -1,0 +1,5 @@
+@import "tailwindcss";
+
+/* Hide scrollbar on tab nav while keeping scroll */
+.tab-scroll::-webkit-scrollbar { display: none; }
+.tab-scroll { -ms-overflow-style: none; scrollbar-width: none; }
